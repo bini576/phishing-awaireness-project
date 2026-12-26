@@ -92,29 +92,17 @@ python3 -m http.server 8000
 ```
 Open your browser and navigate to:
 ```
-http://localhost:8000
+http://localhost:8000/demo/
 ```
 
-### Option B: Using Node.js / NPX
-```bash
-npx serve .
-```
-
-### Option C: Direct Browser Opening
-Simply double-click `index.html` or open it with your preferred web browser.
+### Option B: Live GitHub Pages Demo
+- **Interactive Awareness Walkthrough:** [bini576.github.io/phishing-awaireness-project/demo/](https://bini576.github.io/phishing-awaireness-project/demo/)
 
 ---
 
 ## 📸 Demo Walkthrough
 
-<div align="center">
-
-| 1. Simulated Login Interface | 2. Immediate Training Debrief |
-|:---:|:---:|
-| *(Realistic styling with simulated red flags)* | *(Interactive feedback highlighting user error)* |
-| `![Simulated Login](docs/images/login_demo.png)` | `![Debrief](docs/images/debrief_demo.png)` |
-
-</div>
+![Phishing Awareness Educational Demo](docs/images/demo.png)
 
 ---
 
